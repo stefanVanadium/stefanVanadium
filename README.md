@@ -21,7 +21,7 @@ I build software I use every day, and hardware I want to own.
 - **[mp3-player](https://github.com/stefanVanadium/mp3-player)**: a hi-fi player with a retro look. ESP32, proper DAC + headphone amp, FLAC/WAV, Bluetooth, sunlight-readable display.
 
 ## Low-level playground
-[Bare-metal ARM Cortex-M OS](https://github.com/stefanVanadium/Bare-metal-ARM-Cortex-M-OS-No-Hardware-Required-) · [Toy compiler backend → LLVM IR](https://github.com/stefanVanadium/Toy-Compiler-Backend) · [RISC-V disassembler](https://github.com/stefanVanadium/Basic-RISC-V-Disassembler) · [NULLIFY](https://github.com/stefanVanadium/nullify) · [Automatica UNITBV](https://github.com/stefanVanadium/Automatica-UNITBV): courses and labs, passed down from generation to generation.
+[Bare-metal ARM Cortex-M OS](https://github.com/stefanVanadium/Bare-metal-ARM-Cortex-M-OS-No-Hardware-Required-) · [Toy compiler backend → LLVM IR](https://github.com/stefanVanadium/Toy-Compiler-Backend) · [RISC-V disassembler](https://github.com/stefanVanadium/Basic-RISC-V-Disassembler) · [NULLIFY](https://github.com/stefanVanadium/nullify)
 
 ## Stack
 `TypeScript` `React` `Node.js` `Fastify` `PostgreSQL` `Docker` `Python` `Rust` `C/C++` `KiCad` `ESP32`
